@@ -1,2 +1,3 @@
-# vivekumar18-Prodgy-Infotech-Task3
-The task involves designing and developing an interactive Tic-Tac-Toe game using HTML, CSS, and JavaScript. The game should provide a smooth user experience, professional and colorful UI, and the ability to play in real-time against another player or the computer. 
+<img width="1056" height="945" alt="image" src="https://github.com/user-attachments/assets/0b038e56-1e86-45f7-b85a-5d4fdaf7549c" />
+
+<img width="1120" height="907" alt="image" src="https://github.com/user-attachments/assets/89583a5a-506f-442e-837d-9d27f7eaf3e1" />
